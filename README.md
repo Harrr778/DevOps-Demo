@@ -47,19 +47,19 @@ Note: Actual AWS deployment has not been tested; this is for demonstration purpo
 Docker image is available at: <your-dockerhub-username>/devops-demo:latest
 
 # Project Structure
-
+```
 devops-demo/
-├─ app/
-│  ├─ main.py
-│  └─ requirements.txt
-├─ dockerfile
-├─ k8s/
-│  ├─ deployment.yaml
-│  └─ service.yaml
-├─ terraform/
-│  └─ main.tf
-├─ .github/
-│  └─ workflows/
-│     ├─ ci.yml
-│     └─ ci-cd.yml
-
+├── app
+│ ├── main.py
+│ └── requirements.txt
+├── dockerfile
+├── k8s
+│ ├── deployment.yaml
+│ └── service.yaml
+├── terraform
+│ └── main.tf
+└── .github
+└── workflows
+├── ci.yml
+└── ci-cd.yml
+```
